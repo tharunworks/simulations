@@ -21,11 +21,15 @@ A collection of simulations for learning software engineering and distributed sy
 
 | Load Balancers: Architecture & L4 NAT | L4 NAT, DSR, full proxy, L7 reverse proxy, flow tables, backend discovery, scaling | [Open](https://tharunworks.github.io/simulations/load-balancers/) |
 
+| Ticket & Flash-Sale Inventory Scaling | General admission vs unit-based allocation, hot rows, bucketed inventory, SKIP LOCKED, fragmentation, reservation expiry and sharding | [Open](https://tharunworks.github.io/simulations/ticket-inventory-scaling/) |
+
 ## Chess CAP note
 
 A player using two devices can submit competing moves. For example, Alice's laptop submits `e2e4` to Server A while her phone submits `d2d4` to Server B. During a network partition, independently writable servers can each believe it is White's turn and acknowledge conflicting moves. The simulation demonstrates this issue, a single-authoritative-writer design, stale asynchronous PostgreSQL reads, and unsafe failover.
 
 ## Structure
+
+- `ticket-inventory-scaling/index.html`: inventory allocation and scaling labs.
 
 - `load-balancers/index.html`: L4/L7 load balancer diagrams and L4 NAT notes.
 - `redis-pubsub-websockets/index.html`: Redis Pub/Sub, WebSocket fan-out, and Kafka comparison explainer.
@@ -48,3 +52,4 @@ A player using two devices can submit competing moves. For example, Alice's lapt
 GitHub Pages publishes the root of `main`. The simulations run in the browser; no build step is required.
 
 The original S3 simulator repository and URL remain available.
+
